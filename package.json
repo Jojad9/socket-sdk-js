@@ -108,7 +108,7 @@
     "lint-staged": "16.1.2",
     "nock": "14.0.6",
     "npm-run-all2": "8.0.4",
-    "openapi-typescript": "6.7.6",
+    "openapi-typescript": "7.9.1",
     "oxlint": "1.8.0",
     "type-coverage": "2.29.7",
     "typescript": "~5.8.3",
